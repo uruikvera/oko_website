@@ -1,0 +1,31 @@
+{
+  "date": "2026-10-30",
+  "status": "passed",
+  "locations": 7,
+  "moscow": 6,
+  "petersburg": 1,
+  "pointsInEveryWidgetURL": 7,
+  "missingMedia": [],
+  "scrollUnchanged": true,
+  "browserChecks": [
+    "Yandex live widget with six Moscow points visually confirmed",
+    "Embedded Yandex widget loaded in local HTTP website preview",
+    "Sysoev list selection centers map and updates architectural reference",
+    "Petersburg city switch loads Mariinsky Theatre point and updates card",
+    "Moscow city switch restores six-point view"
+  ],
+  "limits": [
+    "Direct file:// rendering was not exercised by the preview tool. The parent site uses ordinary local scripts and a remote HTTPS iframe, with no map module worker or fetch in the parent.",
+    "Pin clicks inside the cross-origin Yandex iframe do not update the parent photo card; the external list controls the photo and viewport.",
+    "Sysoev finished product image remains unavailable because ImageGen rejected generation."
+  ],
+  "urls": {
+    "korobkova": "https://yandex.ru/map-widget/v1/?lang=ru_RU&l=map&ll=37.628685%2C55.739362&z=16&pt=37.628685%2C55.739362%7E37.6215%2C55.75472222%7E37.646816666666666%2C55.76028333333333%7E37.62948611%2C55.75774167%7E37.61555556%2C55.75833333%7E37.625765%2C55.767499%7E30.296111111111113%2C59.92555611111111",
+    "kokoshnik": "https://yandex.ru/map-widget/v1/?lang=ru_RU&l=map&ll=37.6215%2C55.75472222&z=16&pt=37.628685%2C55.739362%7E37.6215%2C55.75472222%7E37.646816666666666%2C55.76028333333333%7E37.62948611%2C55.75774167%7E37.61555556%2C55.75833333%7E37.625765%2C55.767499%7E30.296111111111113%2C59.92555611111111",
+    "teleshov": "https://yandex.ru/map-widget/v1/?lang=ru_RU&l=map&ll=37.646816666666666%2C55.76028333333333&z=16&pt=37.628685%2C55.739362%7E37.6215%2C55.75472222%7E37.646816666666666%2C55.76028333333333%7E37.62948611%2C55.75774167%7E37.61555556%2C55.75833333%7E37.625765%2C55.767499%7E30.296111111111113%2C59.92555611111111",
+    "trefoil": "https://yandex.ru/map-widget/v1/?lang=ru_RU&l=map&ll=37.62948611%2C55.75774167&z=16&pt=37.628685%2C55.739362%7E37.6215%2C55.75472222%7E37.646816666666666%2C55.76028333333333%7E37.62948611%2C55.75774167%7E37.61555556%2C55.75833333%7E37.625765%2C55.767499%7E30.296111111111113%2C59.92555611111111",
+    "baroque": "https://yandex.ru/map-widget/v1/?lang=ru_RU&l=map&ll=37.61555556%2C55.75833333&z=16&pt=37.628685%2C55.739362%7E37.6215%2C55.75472222%7E37.646816666666666%2C55.76028333333333%7E37.62948611%2C55.75774167%7E37.61555556%2C55.75833333%7E37.625765%2C55.767499%7E30.296111111111113%2C59.92555611111111",
+    "sysoev": "https://yandex.ru/map-widget/v1/?lang=ru_RU&l=map&ll=37.625765%2C55.767499&z=16&pt=37.628685%2C55.739362%7E37.6215%2C55.75472222%7E37.646816666666666%2C55.76028333333333%7E37.62948611%2C55.75774167%7E37.61555556%2C55.75833333%7E37.625765%2C55.767499%7E30.296111111111113%2C59.92555611111111",
+    "mariinsky": "https://yandex.ru/map-widget/v1/?lang=ru_RU&l=map&ll=30.296111111111113%2C59.92555611111111&z=16&pt=37.628685%2C55.739362%7E37.6215%2C55.75472222%7E37.646816666666666%2C55.76028333333333%7E37.62948611%2C55.75774167%7E37.61555556%2C55.75833333%7E37.625765%2C55.767499%7E30.296111111111113%2C59.92555611111111"
+  }
+}

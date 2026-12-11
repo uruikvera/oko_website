@@ -1,0 +1,42 @@
+{
+  "source": "C:\\Users\\kak\\Documents\\Codex\\2026-10-29\\20-23-25-15-20-30-5\\work\\sites\\oko-gallery-v3\\dist\\scroll.js",
+  "checks": [
+    {
+      "name": "single wheel step: smooth midpoint, exact 190ms endpoint, no drift",
+      "pass": true
+    },
+    {
+      "name": "staircase mouse input converges exactly 190ms after final event",
+      "pass": true
+    },
+    {
+      "name": "reverse input settles to negative target; snap clears residual movement",
+      "pass": true
+    },
+    {
+      "name": "60Hz and 144Hz agree at identical timestamps for the same input history",
+      "pass": true
+    },
+    {
+      "historyMaxFor200HzInput": 38
+    },
+    {
+      "name": "history is bounded by the 190ms live window while frames run",
+      "pass": true
+    },
+    {
+      "name": "invalid inputs and unchanged targets do not enqueue work",
+      "pass": true
+    },
+    {
+      "name": "controller has no autoplay and stops requesting frames after convergence",
+      "pass": true
+    }
+  ],
+  "passed": true,
+  "notes": [
+    "Filter reaches its target exactly at last input time +190ms. DOM display is sampled on the first available animation frame at or after that instant.",
+    "History is pruned by sample(); if sampling is suspended while arbitrary push() calls continue, the standalone filter does not impose a hard queue cap. In the controller every scroll schedules a frame.",
+    "No browser visual verification performed."
+  ]
+}
